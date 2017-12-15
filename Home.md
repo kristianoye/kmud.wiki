@@ -1,3 +1,3 @@
-# Welcome to the KMUD wiki!
+## Welcome to the KMUD wiki!
 
-## Getting Started? Read [[KMUD Starters Guide]]
+### Getting Started? Read [[KMUD Starters Guide]]
