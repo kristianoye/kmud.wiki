@@ -12,6 +12,8 @@ For general setup on most systems:
 
 The setup wizard will guide you through configuring the basic MUD options (like MUD name, available ports, etc) but the configuration file allows you to alter the behavior of the MUD and driver in very substantial ways.  WARNING: Changing these settings can have unintended results and should be only modified if you know what you are doing! 
 
+For a detailed explanation of the mudconfig.json file, see the [[Config Explained]] page.
+
 `  "driver": {`
     `"core": "single-core",`
     `"useObjectProxies": false,`
