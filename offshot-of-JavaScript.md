@@ -1,0 +1,11 @@
+KMUD ultimately does boil down to real ECMA script, but it adds some syntactic sugar to make it more like other OOP languages:
+
+* Object properties and methods may be prefixed with access declarations:
+   * private - Private data is only accessible by the type that defines said method/property
+   * protected - Protected data is accessible by the defining type and related types that inherit it.
+   * public - Public data is accessible by any other type in the game.
+   * package - Package methods and properties may be accessed by types defined in the same module.
+
+* Well-defined properties -  Objects defined in the game must expose their data through well-defined properties at compile time.  Javascript/EMCA script treat objects like dictionaries where ad-hoc properties may be added on at any time.  KMUD will throw an error if you try this as the objects are sealed when they are constructed.  This is to enforce interface integrity (even though new properties may be added or removed and the module re-loaded into memory while the game is still running).
+
+* set/get pseudo operators - The object properties themselves will use the set/get operators to actually store and fetch their data from the underlying storage object.  KMUD objects store their instance data in a hidden object so that the instance itself may be swapped out with new versions without any ill effects.  The in-game object is merely an interface with validation logic and other useful methods.
