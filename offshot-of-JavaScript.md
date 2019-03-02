@@ -21,3 +21,6 @@ let player = thisPlayer(),
   writeLine(player.name); <-- Prints Bob and causes memory leak
   writeLine(playerWrapper().name); <-- Prints Frank
 ```
+* Disallowed ECMA patterns - ECMA script is very flexible, but in order to safeguard against malicious code, certain aspects are considered errors if used in "MUDScript".  Use of these patterns would potentially allow code to circumvent the driver's custom call stack maintenance (and thus the security measures).   These patterns include:
+   * func.apply(thisArg, [])
+   * func.call(thisArg, ...)
