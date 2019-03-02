@@ -10,8 +10,13 @@ KMUD ultimately does boil down to real ECMA script, but it adds some syntactic s
 
 * set/get pseudo operators - The object properties themselves will use the set/get operators to actually store and fetch their data from the underlying storage object.  KMUD objects store their instance data in a hidden object so that the instance itself may be swapped out with new versions without any ill effects.  The in-game object is merely an interface with validation logic and other useful methods.
 
-* wrappers (vs objects) - Objects in the game may be represented by direct reference or by using wrappers.  A wrapper is a function that returns a direct reference to an object.  If a piece of code is going to store a reference to a particular object then it should store a wrapper since the wrapper will update automatically if the underlying object is re-compiled whereas a direct reference will go stale.
+* wrappers (vs objects) - Objects in the game may be represented by direct reference or by using wrappers.  A wrapper is a function that returns a direct reference to an object.  If a piece of code is going to store a reference to a particular object then it should store a wrapper since the wrapper will update automatically if the underlying object is re-compiled whereas a direct reference will go stale.  You can think of a wrapper as a proxy or a pointer (although it is not really either of those things).
 
 `let player = thisPlayer(),
-      playerWrapper = wrapper(player); <-- Wrapper will always have the freshest code
+      playerWrapper = wrapper(player); 
+
+... some update changes name from Bob to Frank...
+
+  writeLine(player.name); <-- Prints Bob and causes memory leak
+  writeLine(playerWrapper().name); <-- Prints Frank
 `
