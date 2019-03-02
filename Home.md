@@ -1,7 +1,7 @@
 ## Welcome to the KMUD wiki!
 
 ### What is KMUD?
-KMUD is a text/html-based multiplier dungeon (MUD) written in JavaScript (NodeJS).  KMUD was inspired by LPC-based MUDS from 1989+ where players or wizards, or creators, lived in the same world on-line.  Creators are able to edit and update the game in real-time without needing to restart the server.  The game engine is designed with this sort of multi-player development in mind.  Primary features include:
+KMUD is a text/html-based multiplier dungeon (MUD) written in JavaScript (NodeJS).  KMUD was inspired by the LPC-based MUDS from 1989 and later where players and wizards (or creators) lived in the same world on-line.  Wizards are able to edit and update the game in real-time without needing to restart the server.  The KMUD game engine is designed with this sort of dynamic multi-player development in mind.  Primary features include:
 
 * Transpiled [[offshot of JavaScript]] that includes features similar to other OOP languages.
 * Powerful shell/command interpreter with standard stdout/stderr/stdin streams but with easy-to-use functions for newbie creators.
