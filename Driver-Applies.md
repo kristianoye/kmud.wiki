@@ -4,3 +4,5 @@ A driver apply is an API.  It is an API that a mudlib implements and that the dr
 Contains the most up-to-date list of applies supported by the driver. What is an apply?
 
 * applyCompileVirtual(filename, args[]): This method is called if a physical file cannot be found to load an object for a particular request.  This gives the mudlib the opportunity to dynamically create an object.  Players are generally created dynamically (e.g. loadObjectAsync('/players/f/foo') clones /lib/player.  The default name of this apply is 'compileVirtualObject'
+
+* applyConvertUnits(unitCount, unitType): This apply is used to standardize units of measurement in the game.  For example, an underlying mudlib may store all values in metric but may accept English units from a particular client.  Example: Player requests '10 pounds of floor' and thus a command would call units(10, 'Pounds') to get the mass in grams.  Usually this apply is defined in the master object as 'convertUnits' (although as with most applies, the name can be overridden in the configuration file).
