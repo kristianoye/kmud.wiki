@@ -1,7 +1,10 @@
 ### What is an "apply" anyway?
 A driver apply is an API.  It is an API that a mudlib implements and that the driver calls to either: (1) do something, or (2) return some information.
 
-Contains the most up-to-date list of applies supported by the driver. What is an apply?
+Apples are generally split into several categories:
+1. Apples specific to the master object,
+2. Applies that are specific to living objects,
+3. Applies that may be optionally implemented by any "physical" object in the game.
 
 ## Master Object Applies
 * _applyCompileVirtual(filename, args[])_: This method is called in the master object if a physical file cannot be found to load an object for a particular request.  This gives the mudlib the opportunity to dynamically create an object.  Players are generally created dynamically (e.g. loadObjectAsync('/players/f/foo') clones /lib/player.  The default name of this apply is 'compileVirtualObject'
