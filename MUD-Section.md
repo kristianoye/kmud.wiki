@@ -7,10 +7,10 @@
 * portBindings - Indicates which ports should be prepared for incoming player connections.
 
 ```   "mud": {
-      "name": "Emerald MUD",
-      "adminName": "Kristian Oye",
-      "adminEmail": "kristianoye@gmail.com",
-      "adminCharacter": "kriton",
+      "name": "My MUD",
+      "adminName": "Admin Name",
+      "adminEmail": "mudadminemail@gmail.com",
+      "adminCharacter": "admin",
       "features": {
          "autoWiz": false,
          "intermud3": true,
