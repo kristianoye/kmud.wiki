@@ -1,4 +1,7 @@
-## The MUD section controls the highest-level settings of the MUD.  This includes:
+## MUD Section
+
+The MUD section controls the highest-level settings of the MUD.  This includes:
+
 * name - The name of the MUD as it appears on commands and on the Intermud.
 * adminName - The real name of the primary name.  This may be prefixed with '#' for privacy (but discouraged).
 * adminEmail - The real email address of the primary admin.  This may be prefixed with '#' for privacy.
