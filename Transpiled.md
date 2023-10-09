@@ -1,6 +1,6 @@
 KMUD converts [[MUDScript]] into NodeJS script such that your original script that may look something like:
 
-![image](https://github.com/kristianoye/kmud/assets/9437527/964d49ac-7429-4146-b228-5878bdd1470b)
+![image](https://github.com/kristianoye/kmud/assets/9437527/f312a5f0-e1f3-4b0a-8f22-bcead6b0dd0f)
 
 Into something like:
 
