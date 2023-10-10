@@ -1,4 +1,4 @@
-KMUD ultimately does boil down to real ECMA script, but it adds some syntactic sugar to make it more like other OOP languages:
+KMUD is [[Transpiled]] to ECMA script and adds some syntactic sugar to make it more like other OOP languages:
 
 * Object properties and methods may be prefixed with access declarations:
    * private - Private data is only accessible by the type that defines said method/property
