@@ -24,3 +24,6 @@ let player = thisPlayer(),
 * Disallowed ECMA patterns - ECMA script is very flexible, but in order to safeguard against malicious code, certain aspects are considered errors if used in "MUDScript".  Use of these patterns would potentially allow code to circumvent the driver's custom call stack maintenance (and thus the security measures).   These patterns include:
    * func.apply(thisArg, [])
    * func.call(thisArg, ...)
+   * func.bind(thisArg), and also includes attempts to circumnavigate this policy, e.g.:
+   * func['call'](master(), 'shutdown')
+   * func['ca' + 'll'](master(), 'shutdown')
