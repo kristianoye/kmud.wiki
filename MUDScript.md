@@ -26,4 +26,5 @@ let player = thisPlayer(),
    * func.call(thisArg, ...)
    * func.bind(thisArg), and also includes attempts to circumnavigate this policy, e.g.:
    * func\['call'\](master(), 'shutdown')
-   * func\['ca' + 'l'\](master(), 'shutdown')
+   * func\['ca' + 'll'\](master(), 'shutdown')
+   * var totallySafe = 'call'; func\[totallySafe\](master(), 'shutdown')
