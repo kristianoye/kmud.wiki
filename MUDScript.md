@@ -13,6 +13,7 @@ KMUD is [[Transpiled]] to JavaScript (ES6+) script and adds some syntactic sugar
 * Injected superclass 
    * All MUDScript classes must implement one of the provided base types (MUDObject or MUDMixin)
    * If a class does not explicitly extend a type, then the compiler will use the `injectedSuperClass` option (defaults to 'MUDObject')
+   * The MUDMixin class is provided to extend functionality only.  MUDMixins cannot be instantiated. 
 
 * Custom constructor name
    * MUDScript does not allow the use of the traditional ES6 `constructor` method as this would prevent multiple inheritance.
