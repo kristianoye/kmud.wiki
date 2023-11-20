@@ -10,6 +10,10 @@ KMUD is [[Transpiled]] to JavaScript (ES6+) script and adds some syntactic sugar
    * MUDScript classes may be extended by multiple types.  Example:
       `class Room extends Container, SmellSupport, LookSupport { ... }`
 
+* Injected superclass 
+   * All MUDScript classes must implement one of the provided base types (MUDObject or MUDMixin)
+   * If a class does not explicitly extend a type, then the compiler will use the `injectedSuperClass` option (defaults to 'MUDObject')
+
 * Custom constructor name
    * MUDScript does not allow the use of the traditional ES6 `constructor` method as this would prevent multiple inheritance.
    * MUDScript uses a constructor named `create`
