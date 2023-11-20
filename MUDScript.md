@@ -14,6 +14,7 @@ KMUD is [[Transpiled]] to JavaScript (ES6+) script and adds some syntactic sugar
    * MUDScript does not allow the use of the traditional ES6 `constructor` method as this would prevent multiple inheritance.
    * MUDScript uses a constructor named `create`
    * MUDScript classes must always call `super.create(...)` as their first statement
+   * Parameters may be passed to `create` when an instance is created using `new (Room, ...args)` or `await createAsync(Room, ...args`
 
 * Custom class modifiers
    * `abstract` Abstract classes may not be instantiated.  They are strictly to be inherited.  Any abstract members must be explicitly declared by the first non-abstract child class.
