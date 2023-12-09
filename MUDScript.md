@@ -21,7 +21,8 @@ KMUD is [[Transpiled]] to JavaScript (ES6+) script and adds some syntactic sugar
    * Parameters may be passed to `create` when an instance is created using `new (Room, ...args)` or `await createAsync(Room, ...args`
 
 * Async Constructors
-MUDScript allows for asynchronous constructors although this means types with async constructors can only be instantiated in an async context.
+   * MUDScript allows for asynchronous constructors
+   * Types with async constructors can only be instantiated in an async context.
 
 * Custom class modifiers
    * `abstract` Abstract classes may not be instantiated.  They are strictly to be inherited.  Any abstract members must be explicitly declared by the first non-abstract child class.
