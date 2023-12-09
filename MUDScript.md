@@ -11,15 +11,17 @@ KMUD is [[Transpiled]] to JavaScript (ES6+) script and adds some syntactic sugar
       `class Room extends Container, SmellSupport, LookSupport { ... }`
 
 * Injected superclass 
-   * All MUDScript classes must implement one of the provided base types (MUDObject or MUDMixin)
+   * All MUDScript classes must extend MUDObject, either directly or through inheritance.
    * If a class does not explicitly extend a type, then the compiler will use the `injectedSuperClass` option (defaults to 'MUDObject')
-   * The MUDMixin class is provided to extend functionality only.  MUDMixins cannot be instantiated. 
 
 * Custom constructor name
-   * MUDScript does not allow the use of the traditional ES6 `constructor` method as this would prevent multiple inheritance.
-   * MUDScript uses a constructor named `create`
+   * MUDScript does not allow the use of the traditional ES6 `constructor` method as this would prevent multiple inheritance.  The compiler may allow the use of the word 'constructor', but it will be substituted for the configured, default constructor name.
+   * MUDScript uses a constructor named `create` unless overridden in the compiler config.
    * MUDScript classes must always call `super.create(...)` as their first statement
    * Parameters may be passed to `create` when an instance is created using `new (Room, ...args)` or `await createAsync(Room, ...args`
+
+* Async Constructors
+MUDScript allows for asynchronous constructors although this means types with async constructors can only be instantiated in an async context.
 
 * Custom class modifiers
    * `abstract` Abstract classes may not be instantiated.  They are strictly to be inherited.  Any abstract members must be explicitly declared by the first non-abstract child class.
